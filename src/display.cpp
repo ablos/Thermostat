@@ -253,7 +253,7 @@ void DisplayManager::drawDate()
     if (timeManager.isSynced())
     {
         Timezone& tz = timeManager.getTimezone();
-        dateString += dataManager.getLanguagePack()->days[tz.weekday()];
+        dateString += dataManager.getLanguagePack()->days[tz.weekday() - 1];
         dateString += ", ";
         dateString += tz.day();
         dateString += " ";
